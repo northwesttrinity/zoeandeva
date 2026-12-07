@@ -76,5 +76,11 @@
     "artist": "Zoe & Eva",
     "file": "music/safari.mp3",
     "emoji": "🦁"
+  },
+  {
+    "title": "Jungle Beat",
+    "artist": "Zoe & Eva",
+    "file": "music/jungle-beat.mp3",
+    "emoji": "🥁"
   }
 ]
