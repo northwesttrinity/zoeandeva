@@ -88,5 +88,11 @@
     "artist": "Zoe & Eva",
     "file": "music/blast-off.mp3",
     "emoji": "🚀"
+  },
+  {
+    "title": "Dinosaur Stomp",
+    "artist": "Zoe & Eva",
+    "file": "music/dinosaur-stomp.mp3",
+    "emoji": "🦖"
   }
 ]
