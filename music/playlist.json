@@ -94,5 +94,29 @@
     "artist": "Zoe & Eva",
     "file": "music/dinosaur-stomp.mp3",
     "emoji": "🦖"
+  },
+  {
+    "title": "Giddy-Up",
+    "artist": "Zoe & Eva",
+    "file": "music/giddy-up.mp3",
+    "emoji": "🐎"
+  },
+  {
+    "title": "Press Start",
+    "artist": "Zoe & Eva",
+    "file": "music/press-start.mp3",
+    "emoji": "🎮"
+  },
+  {
+    "title": "Celtic Gold",
+    "artist": "Zoe & Eva",
+    "file": "music/celtic-gold.mp3",
+    "emoji": "☘️"
+  },
+  {
+    "title": "Pirate Song",
+    "artist": "Zoe & Eva",
+    "file": "music/pirate-song.mp3",
+    "emoji": "🏴‍☠️"
   }
 ]
